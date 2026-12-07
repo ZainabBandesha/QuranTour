@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background">#F7F9FC</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="primaryNavy">#0A1A3A</color>
+    <color name="primaryNavyDark">#050D1D</color>
+    <color name="accentGold">#D4AF37</color>
+
+    <color name="textPrimary">#0A1A3A</color>
+    <color name="textSecondary">#6B7280</color>
+
+    <!-- Colors from night.xml that are still needed -->
+    <color name="backgroundWhite">#050D1D</color>
+    <color name="surfaceWhite">#13294B</color>
+    <color name="darkBackground">#050D1D</color>
+    <color name="darkSurface">#13294B</color>
+</resources>
